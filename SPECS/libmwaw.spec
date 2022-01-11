@@ -1,8 +1,8 @@
 %global apiversion 0.3
 
 Name: libmwaw
-Version: 0.3.20
-Release: 2%{?dist}
+Version: 0.3.21
+Release: 1%{?dist}
 Summary: A library for import of many old Mac document formats
 
 License: LGPLv2+ or MPLv2.0
@@ -107,6 +107,9 @@ install -m 0644 mwaw2*.1 %{buildroot}/%{_mandir}/man1
 %{_mandir}/man1/mwaw2text.1*
 
 %changelog
+* Tue Dec 14 2021 Caolán McNamara <caolanm@redhat.com> - 0.3.21-1
+- rhbz#2031658 merge in fedora 34 changes
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 0.3.20-2
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
